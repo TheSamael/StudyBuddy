@@ -1,0 +1,10 @@
+{
+  "name": "StudyBuddy",
+  "description": "A calming, AI-powered journaling and chat application designed specifically for highly stressed Indian students preparing for NEET, JEE, and other competitive exams.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
